@@ -8,11 +8,6 @@ Contract It makes contracts readable for non-lawyers, because navigating legales
 
 **[Live Website](https://contract-it.vercel.app/)** | **[Source Code](https://github.com/wafflebytes/ContractIt)**
 
-## Screenshots
-
-| Landing Page | Workspace |
-| :---: | :---: |
-| ![Landing](docs/screenshots/landing-desktop.png) | ![Workspace](docs/screenshots/desk-desktop.png) |
 
 ## Key Features
 
