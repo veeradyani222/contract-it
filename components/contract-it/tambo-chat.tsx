@@ -1,7 +1,7 @@
 "use client"
 
 import React, { useState, useRef, useEffect } from "react"
-import { Bot, Send, Search, AlertTriangle, PenTool, BookOpen, CheckSquare, Mic, Paperclip, Loader2, Github } from "lucide-react"
+import { Bot, Send, Search, AlertTriangle, PenTool, BookOpen, CheckSquare, Mic, Paperclip, Loader2 } from "lucide-react"
 import { useTamboThread } from "@tambo-ai/react"
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 
@@ -494,23 +494,6 @@ export function TamboChat({ appState }: { appState?: 'empty' | 'processing' | 'a
                 <span className="w-4 h-0.5 bg-slate-400 rounded-full" />
               </div>
             </button>
-            <TooltipProvider delayDuration={0}>
-              <Tooltip>
-                <TooltipTrigger asChild>
-                  <a
-                    href="https://github.com/wafflebytes/ContractIt-Tambo"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="h-8 w-8 rounded-lg border border-stone-200/60 bg-white flex items-center justify-center text-stone-500 hover:text-stone-700 hover:bg-stone-50 transition-all shadow-sm"
-                  >
-                    <Github className="w-4 h-4" />
-                  </a>
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p>Build using Tambo, check out GitHub</p>
-                </TooltipContent>
-              </Tooltip>
-            </TooltipProvider>
           </div>
 
           <div className={`flex flex-col items-center flex-1 ${isSearchFocused ? 'hidden' : 'flex'}`}>
